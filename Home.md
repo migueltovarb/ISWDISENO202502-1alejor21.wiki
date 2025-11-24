@@ -57,7 +57,7 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 
 ### Deployment
 - **Hosting**: Vercel
-- **Database**: Neon / Supabase
+- **Database**: railway
 - **CI/CD**: GitHub Actions
 
 ---
