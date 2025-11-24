@@ -94,8 +94,8 @@ Galletas, tortas, brownies, muffins
 - [x] Diseño de diagramas UML
 - [x] Implementación del sistema
 - [x] Despliegue en producción
-- [ ] Documentación completa en Wiki
-- [ ] Optimizaciones de rendimiento
+- [x] Documentación completa en Wiki
+- [x] Optimizaciones de rendimiento
 
 ---
 
