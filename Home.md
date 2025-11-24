@@ -25,22 +25,11 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 - [[Diagrama de Contexto]] 
 - [[Diagrama de Clases]] - Estructura orientada a objetos
 - [[Diagrama de Secuencia]] - Flujos de procesos
-- [[Diagrama vista de desarrollo]] - Modelo de base de datos
+- [[Diagrama  de vista de desarrollo]] - Modelo de base de datos
 - [[Diagrama de componentes]] - Componentes del sistema
 - [[Diagrama de Despliegue]] - Infraestructura y deployment
 
-### 💻 Implementación
-- [[Arquitectura del Sistema]] - Stack tecnológico
-- [[Modelo de Datos]] - Estructura de la base de datos
-- [[API Documentation]] - Endpoints y servicios
 
-### 📖 Guías de Usuario
-- [[Guía de Instalación]] - Setup del entorno de desarrollo
-- [[Manual del Cliente]] - Cómo realizar pedidos
-- [[Manual del Empleado]] - Gestión de pedidos y estados
-- [[Manual del Administrador]] - Configuración y reportes
-
----
 
 ## ✨ Características Principales
 
