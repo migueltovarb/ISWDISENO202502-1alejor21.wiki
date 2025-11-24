@@ -22,7 +22,7 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 - [[Casos de Uso del Sistema]] - Interacciones principales
 
 ### 🎨 Diagramas UML
-- [[Diagrama de Casos de Uso]] - Actores y funcionalidades
+- [[Diagrama de Contexto]] 
 - [[Diagrama de Clases]] - Estructura orientada a objetos
 - [[Diagrama de Secuencia]] - Flujos de procesos
 - [[Diagrama Entidad-Relación]] - Modelo de base de datos
