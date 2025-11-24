@@ -16,7 +16,7 @@
 #### Diagramas Estructurales
 - [📐 Diagrama de Clases](Diagrama-de-Clases)
 - [🔧 Diagrama de Componentes](Diagrama-de-Componentes)
-- [🏗️ Diagrama de Vista de Desarrollo](Diagrama  de vista de desarrollo)
+- [🏗️ Diagrama de Vista de Desarrollo](Diagrama-de-vista-de-desarrollo)
 
 #### Diagramas de Despliegue
 - [🌍 Diagrama de Vista de Despliegue](Diagrama-de-Vista-de-Despliegue)
