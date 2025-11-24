@@ -25,8 +25,8 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 - [[Diagrama de Contexto]] 
 - [[Diagrama de Clases]] - Estructura orientada a objetos
 - [[Diagrama de Secuencia]] - Flujos de procesos
-- [[Diagrama Entidad-Relación]] - Modelo de base de datos
-- [[Diagrama de Arquitectura]] - Componentes del sistema
+- [[Diagrama vista de desarrollo]] - Modelo de base de datos
+- [[Diagrama de componentes]] - Componentes del sistema
 - [[Diagrama de Despliegue]] - Infraestructura y deployment
 
 ### 💻 Implementación
