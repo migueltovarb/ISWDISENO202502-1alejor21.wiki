@@ -11,7 +11,6 @@
 
 #### Diagramas de Comportamiento
 - [🌐 Diagrama de Contexto](Diagrama-de-Contexto)
-- [📊 Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 - [⏱️ Diagrama de Secuencia](Diagrama-de-Secuencia)
 
 #### Diagramas Estructurales
