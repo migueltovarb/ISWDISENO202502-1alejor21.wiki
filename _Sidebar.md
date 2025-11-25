@@ -1,27 +1,22 @@
 ## 📚 Documentación del Sistema
 
 ### 📋 Requerimientos
-- [🎯 Requerimientos Funcionales](Requerimientos-Funcionales)
-- [⚙️ Requerimientos No Funcionales](Requerimientos-No-Funcionales)
+- [Requerimientos Funcionales](Requerimientos%20Funcionales)
+- [Requerimientos No Funcionales](Requerimientos%20No%20Funcionales)
 
 ### 📖 Casos de Uso
-- [📊 Casos de Uso del Sistema](Casos-de-Uso-del-Sistema)
+- [Casos de Uso del Sistema](Casos%20de%20Uso%20del%20Sistema)
 
 ### 🎨 Diagramas UML
 
-#### Diagramas de Comportamiento
-- [🌐 Diagrama de Contexto](Diagrama-de-Contexto)
-- [⏱️ Diagrama de Secuencia](Diagrama-de-Secuencia)
-
-#### Diagramas Estructurales
-- [📐 Diagrama de Clases](Diagrama-de-Clases)
-- [🔧 Diagrama de Componentes](Diagrama-de-Componentes)
-- [Diagrama  de vista de desarrollo](Diagrama-de-vista-de-desarrollo)
-
-#### Diagramas de Despliegue
-- [🌍 Diagrama de Vista de Despliegue](Diagrama-de-Vista-de-Despliegue)
+- [Diagrama de Contexto](Diagrama%20de%20Contexto)
+- [Diagrama de Clases](Diagrama%20de%20Clases)
+- [Diagrama de Secuencia](Diagrama%20de%20Secuencia)
+- [Diagrama de vista de desarrollo](Diagrama%20de%20vista%20de%20desarrollo)
+- [Diagrama de componentes](Diagrama%20de%20componentes)
+- [Diagrama de Despliegue](Diagrama%20de%20Despliegue)
 
 ---
 
 ### 🚀 Inicio
-- [🏠 Home](Home)
+- [Home](Home)
