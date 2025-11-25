@@ -12,11 +12,6 @@
 - [Diagrama de Contexto](Diagrama%20de%20Contexto)
 - [Diagrama de Clases](Diagrama%20de%20Clases)
 - [Diagrama de Secuencia](Diagrama%20de%20Secuencia)
-- [Diagrama de vista de desarrollo](Diagrama%20de%20vista%20de%20desarrollo)
+- [Diagrama de vista de desarrollo](Diagrama--de-vista-de-desarrollo)
 - [Diagrama de componentes](Diagrama%20de%20componentes)
 - [Diagrama de Despliegue](Diagrama%20de%20Despliegue)
-
----
-
-### 🚀 Inicio
-- [Home](Home)
