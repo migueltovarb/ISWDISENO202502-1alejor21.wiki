@@ -17,17 +17,17 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 ## 📚 Navegación de la Documentación
 
 ### 📊 Análisis y Diseño
-- [[Requerimientos Funcionales]] - Funcionalidades del sistema
-- [[Requerimientos No Funcionales]] - Rendimiento, seguridad y usabilidad
-- [[Casos de Uso del Sistema]] - Interacciones principales
+- [[Requerimientos Funcionales]] — Funcionalidades y reglas clave del sistema
+- [[Requerimientos No Funcionales]] — Rendimiento, seguridad, usabilidad, calidad
+- [[Casos de Uso del Sistema]] — Principales escenarios y flujos de usuario
 
 ### 🎨 Diagramas UML
-- [[Diagrama de Contexto]] 
-- [[Diagrama de Clases]] - Estructura orientada a objetos
-- [[Diagrama de Secuencia]] - Flujos de procesos
-- [[Diagrama  de vista de desarrollo]] - Modelo de base de datos
-- [[Diagrama de componentes]] - Componentes del sistema
-- [[Diagrama de Despliegue]] - Infraestructura y deployment
+- [[Diagrama de Contexto]] — Interacciones del sistema con actores y sistemas externos
+- [[Diagrama de Clases]] — Estructura del dominio, entidades y relaciones principales
+- [[Diagrama de Secuencia]] — Flujo temporal de mensajes para los procesos clave
+- [[Diagrama de vista de desarrollo]] — Organización interna del código y arquitectura en capas
+- [[Diagrama de componentes]] — Distribución física y dependencias entre módulos del sistema
+- [[Diagrama de Despliegue]] — Infraestructura real, nodos, entornos cloud y comunicaciones
 
 
 
