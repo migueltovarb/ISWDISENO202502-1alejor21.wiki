@@ -25,7 +25,7 @@ Sistema móvil y web que permite a los estudiantes y personal del campus realiza
 - [[Diagrama de Contexto]] — Interacciones del sistema con actores y sistemas externos
 - [[Diagrama de Clases]] — Estructura del dominio, entidades y relaciones principales
 - [[Diagrama de Secuencia]] — Flujo temporal de mensajes para los procesos clave
-- [[Diagrama de vista de desarrollo]] — Organización interna del código y arquitectura en capas
+- [[Diagrama  de vista de desarrollo]] — Organización interna del código y arquitectura en capas
 - [[Diagrama de componentes]] — Distribución física y dependencias entre módulos del sistema
 - [[Diagrama de Despliegue]] — Infraestructura real, nodos, entornos cloud y comunicaciones
 
